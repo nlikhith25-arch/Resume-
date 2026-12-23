@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Website | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">My<span>Profile</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links">
+      <a class="active" href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO MY WEBSITE</p>
+        <h1>Hello, I'm <span>Likhith.N</span></h1>
+        <p class="lead">BE Computer Science and Engineering student at Brindavan College of Engineering.</p>
+        <div class="actions">
+          <a class="btn" href="resume.html">View Resume</a>
+          <a class="btn btn-outline" href="biodata.html">View Bio-data</a>
+        </div>
+      </div>
+      <div class="profile-placeholder" aria-label="Profile photo placeholder">
+        <div class="avatar">LN</div>
+        <p>Add your photo here</p>
+      </div>
+    </section>
+    <section class="quick-grid">
+      <article class="info-card"><div class="card-icon">01</div><h2>Resume</h2><p>Explore my education, technical skills, projects and career objective.</p><a href="resume.html">Read resume →</a></article>
+      <article class="info-card"><div class="card-icon">02</div><h2>Bio-data</h2><p>View my personal details, family information, interests and declaration.</p><a href="biodata.html">Read bio-data →</a></article>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Likhith.N · Personal Website</footer>
+</body>
+</html>
